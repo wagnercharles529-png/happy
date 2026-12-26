@@ -1,6 +1,6 @@
 {
-  "name": "Abe's Celestial Birthday Quest",
-  "description": "A modern, romantic, and interactive birthday landing page and riddle quest for Abe (Apple), built with glowing gradients, frosted glass aesthetics, and interactive celebrations.",
+  "name": "Hanifer's Celestial Birthday Quest",
+  "description": "A romantic, interactive birthday love quest and riddle celebration for my girlfriend Hanifer in Zambia, featuring glowing frosted glass design, live Lusaka time, quiz surprises, candles, and photo upload.",
   "requestFramePermissions": ["camera", "microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
